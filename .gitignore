@@ -1,0 +1,16 @@
+# ESP-IDF build outputs
+build/
+managed_components/
+sdkconfig.old
+
+# Local IDE / editor settings
+.vscode/
+.clangd
+.idea/
+.cache/
+
+# Binaries / logs
+*.elf
+*.bin
+*.map
+*.log
